@@ -1,12 +1,13 @@
-# Explorador interactivo de arquitectura I/O – GP08
+# GP08 – Explorador interactivo de arquitectura I/O
 
-Aplicación educativa en Python y Streamlit para el proyecto de control térmico de un tanque industrial de agua.
+Aplicación educativa en Streamlit para el proyecto de control térmico de un tanque industrial de agua.
 
-## Archivos
-- `app.py`: aplicación Streamlit, diagrama, explorador de fichas y tabla I/O.
-- `dispositivos.json`: datos de sensores, actuadores, PLC, módulos e interfaces.
-- `assets/`: imágenes esquemáticas individuales de cada componente.
-- `requirements.txt`: dependencias para Streamlit Community Cloud.
+## Función nueva
+En la pestaña **Fichas técnicas interactivas**, selecciona un componente en el panel izquierdo. La imagen y los datos técnicos aparecen a la derecha en secciones desplegables:
+- Ficha técnica general
+- Interfaz y conexión
+- Observaciones y datos por confirmar
+- Función dentro del proyecto
 
 ## Ejecutar localmente
 ```bash
@@ -14,12 +15,12 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Publicar en GitHub y Streamlit Community Cloud
-1. Crea un repositorio en GitHub.
-2. Descomprime este ZIP y sube al repositorio `app.py`, `dispositivos.json`, `requirements.txt`, `README.md` y la carpeta `assets/`.
-3. En Streamlit Community Cloud selecciona **New app**.
-4. Conecta el repositorio, selecciona la rama (normalmente `main`) y el archivo principal `app.py`.
+## Publicar en Streamlit Community Cloud
+1. Sube el contenido de esta carpeta a un repositorio público de GitHub.
+2. En https://share.streamlit.io crea una aplicación nueva.
+3. Selecciona tu repositorio y la rama `main`.
+4. En **Main file path** escribe `app.py`.
 5. Pulsa **Deploy**.
 
 ## Importante
-Las imágenes de `assets/` son esquemas referenciales preparados para identificar cada componente; no son fotografías ni sustituyen las hojas de datos del fabricante. Los modelos, rangos, alimentación y direcciones marcados como referenciales deben confirmarse con la referencia comercial exacta y la configuración real en TIA Portal. La aplicación no se comunica con un PLC físico ni acciona maquinaria.
+Aplicación educativa: no se comunica con un PLC físico ni acciona maquinaria. Direcciones, referencias y parámetros marcados como orientativos deben verificarse con las hojas de datos y la configuración real.
